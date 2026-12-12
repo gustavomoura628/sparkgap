@@ -8,10 +8,12 @@ No build step, no dependencies. A Python 3.10+ standard-library server and a bro
 ## Quick start
 
 ```sh
-python3 server.py --open
+./run.sh          # Linux and macOS
+run.bat           # Windows (or double-click it)
 ```
 
-The app opens at <http://127.0.0.1:8073/>. Press any key to start.
+Both start `server.py --open` and pass any extra arguments on to it (for example `--data-dir DIR`).
+The app opens at <http://127.0.0.1:8073/>. Press any key to start. Stop the server with `Ctrl+C`.
 
 | Key | Action |
 |---|---|
@@ -180,6 +182,7 @@ has already been released: existing histories have already run it.
 
 | Path | Contents |
 |---|---|
+| `run.sh`, `run.bat` | Launchers: start the server and open the app |
 | `server.py` | Static file server and JSON storage API |
 | `web/js/morse.js` | Code table, Koch order, PARIS and Farnsworth timing |
 | `web/js/trainer.js` | Unlock rules, character weighting, mastery score |
